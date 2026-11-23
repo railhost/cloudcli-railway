@@ -4,9 +4,9 @@
 FROM node:22-bookworm-slim
 
 ARG CLOUDCLI_VERSION=1.37.9
-ARG CLAUDE_CODE_VERSION=2.1.325
-ARG CODEX_VERSION=0.169.0
-ARG OPENCODE_VERSION=1.19.5
+ARG CLAUDE_CODE_VERSION=2.1.330
+ARG CODEX_VERSION=0.171.0
+ARG OPENCODE_VERSION=1.19.6
 
 # Build tools are needed for native modules (node-pty, better-sqlite3, bcrypt).
 # The rest is what coding agents commonly expect to find on the box.

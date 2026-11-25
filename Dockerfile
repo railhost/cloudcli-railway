@@ -3,9 +3,9 @@
 # (.github/workflows/update.yml) bumps them automatically after a smoke test.
 FROM node:22-bookworm-slim
 
-ARG CLOUDCLI_VERSION=1.37.9
-ARG CLAUDE_CODE_VERSION=2.1.330
-ARG CODEX_VERSION=0.171.0
+ARG CLOUDCLI_VERSION=1.37.10
+ARG CLAUDE_CODE_VERSION=2.1.332
+ARG CODEX_VERSION=0.172.0
 ARG OPENCODE_VERSION=1.19.6
 
 # Build tools are needed for native modules (node-pty, better-sqlite3, bcrypt).
